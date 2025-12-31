@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+*.log
+
+# AWS
+.aws/
+
+# Large / generated files
+*.zip
+# Large model artifacts
+.venv/
+__pycache__/
+*.pyc
+
+# Large model artifacts (do not push)
+models/*.keras
+models/*.h5
+
+# Optional: datasets if huge
+data/
